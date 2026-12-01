@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIVA BOOKS | Handwriting Work From Home</title>
+  <meta name="description" content="Earn from home with handwriting work by VIVA BOOKS PUBLICATION. Materials delivered to your doorstep, with monthly earnings and guaranteed payout.">
+  <meta name="author" content="VIVA BOOKS PUBLICATION">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VIVA BOOKS | Handwriting Work From Home">
+  <meta property="og:description" content="Handwriting work from home with doorstep delivery and monthly earnings from VIVA BOOKS PUBLICATION.">
+  <meta property="og:image" content="https://notebook-benefit-showcase.lovable.app/__l5e/assets-v1/c88281ea-5b10-4c3a-9f4f-bec28310c8e6/notebook-writing.jpg">
+
+  <!-- Google Fonts: DM Sans & Dancing Script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..800&display=swap" rel="stylesheet">
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1855425202323100');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1855425202323100&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      --background: #faf5ed;
+      --foreground: #261c15;
+      --card: #fffdf9;
+      --primary: #b63517;
+      --primary-hover: #9f2e14;
+      --primary-foreground: #ffffff;
+      --secondary: #f5eee3;
+      --muted-foreground: #78685f;
+      --accent-foreground: #003f43;
+      --border: #e8ded1;
+      --panel-shadow: 0 24px 50px -20px rgba(135, 65, 40, 0.28), 0 8px 24px -10px rgba(0, 0, 0, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--background);
+      color: var(--foreground);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem 1rem;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+
+    @media (min-width: 640px) {
+      body {
+        padding: 2rem 1.5rem;
+      }
+    }
+
+    .card {
+      width: 100%;
+      max-width: 34rem;
+      background-color: var(--card);
+      border: 1px solid rgba(232, 222, 209, 0.7);
+      border-radius: 1.5rem;
+      padding: 2rem 1.25rem;
+      box-shadow: var(--panel-shadow);
+      animation: cardEntrance 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    @media (min-width: 640px) {
+      .card {
+        padding: 2.5rem 2.25rem;
+        border-radius: 1.75rem;
+      }
+    }
+
+    @keyframes cardEntrance {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .header {
+        margin-bottom: 1.75rem;
+      }
+    }
+
+    .logo-badge {
+      display: flex;
+      width: 2.75rem;
+      height: 2.75rem;
+      align-items: center;
+      justify-content: center;
+      border-radius: 0.75rem;
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      box-shadow: 0 4px 10px rgba(182, 53, 23, 0.25);
+      transition: transform 0.25s ease;
+    }
+
+    .card:hover .logo-badge {
+      transform: scale(1.05) rotate(-3deg);
+    }
+
+    .brand-title {
+      display: block;
+      font-size: 1rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--foreground);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      display: block;
+      margin-top: 0.15rem;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--muted-foreground);
+    }
+
+    .hero-title {
+      font-size: 1.75rem;
+      font-weight: 800;
+      line-height: 1.15;
+      text-align: center;
+      max-width: 30rem;
+      margin: 0 auto;
+      color: var(--foreground);
+    }
+
+    @media (min-width: 640px) {
+      .hero-title {
+        font-size: 2.125rem;
+      }
+    }
+
+    .highlight {
+      color: var(--primary);
+      white-space: nowrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      border-radius: 0.75rem;
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      box-shadow: 0 6px 16px -2px rgba(182, 53, 23, 0.4);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px -2px rgba(182, 53, 23, 0.45);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+      box-shadow: 0 3px 8px -2px rgba(182, 53, 23, 0.4);
+    }
+
+    .btn-hero {
+      margin-top: 1.25rem;
+      height: 3rem;
+      padding: 0 1.75rem;
+      font-size: 1rem;
+    }
+
+    .hero-desc {
+      margin: 1rem auto 0;
+      max-width: 28rem;
+      font-size: 0.875rem;
+      line-height: 1.55;
+      text-align: center;
+      color: var(--muted-foreground);
+    }
+
+    .preview-figure {
+      margin: 1.5rem auto 0;
+      width: 176px;
+      overflow: hidden;
+      border-radius: 1.5rem;
+      box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.12);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    @media (min-width: 640px) {
+      .preview-figure {
+        margin-top: 1.75rem;
+        width: 196px;
+      }}
+
+    .preview-figure:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 16px 32px -6px rgba(0, 0, 0, 0.16);
+    }
+
+    .preview-figure img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+
+    .handwriting-box {
+      margin: 1rem auto 0;
+      width: 100%;
+      max-width: 17.5rem;
+      background-color: rgba(250, 245, 237, 0.7);
+      border: 1px solid rgba(232, 222, 209, 0.8);
+      border-radius: 1rem;
+      padding: 1rem 1.25rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    }
+
+    @media (min-width: 640px) {
+      .handwriting-box {
+        margin-top: 1.25rem;
+      }
+    }
+
+    .handwriting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid rgba(232, 222, 209, 0.9);
+      border-bottom: 1px solid rgba(232, 222, 209, 0.9);
+      padding: 0.4rem 0;
+    }
+
+    .handwriting-text {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.65rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--foreground);
+    }
+
+    .pen-icon {
+      margin-right: 1.25rem;
+      width: 1.5rem;
+      height: 1.5rem;
+      transform: rotate(-20deg);
+      color: var(--foreground);
+      animation: penWiggle 4s ease-in-out infinite;
+    }
+
+    @keyframes penWiggle {
+      0%, 100% { transform: rotate(-20deg); }
+      50% { transform: rotate(-10deg) translateY(-2px); }
+    }
+
+    .handwriting-caption {
+      margin-top: 0.75rem;
+      font-size: 0.75rem;
+      line-height: 1.35;
+      text-align: left;
+      color: var(--muted-foreground);
+    }
+
+    .cta-grid {
+      margin-top: 1.25rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+
+    @media (min-width: 640px) {
+      .cta-grid {
+        margin-top: 1.5rem;
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .btn-cta {
+      height: 3rem;
+      padding: 0 1rem;
+      font-size: 1rem;
+    }
+
+    .btn-outline {
+      background-color: var(--background);
+      border: 1px solid var(--border);
+      color: var(--foreground);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--secondary);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    .btn-outline:active {
+      transform: translateY(0);
+    }
+
+    .stats-grid {
+      margin-top: 1rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+    }
+
+    @media (min-width: 640px) {
+      .stats-grid {
+        margin-top: 1.25rem;
+      }
+    }
+
+    .stat-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.25rem;
+      background-color: rgba(250, 245, 237, 0.85);
+      border-radius: 0.5rem;
+      padding: 0.6rem 0.35rem;
+      min-height: 4.5rem;
+      text-align: center;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+      border: 1px solid rgba(232, 222, 209, 0.4);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-2px);
+      background-color: rgba(250, 245, 237, 1);
+    }
+
+    @media (min-width: 640px) {
+      .stat-card {
+        flex-direction: row;
+        gap: 0.5rem;
+        padding: 0.6rem 0.75rem;
+      }
+    }
+
+    .stat-icon {
+      width: 1rem;
+      height: 1rem;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .stat-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--foreground);
+    }
+
+    @media (min-width: 640px) {
+      .stat-title {
+        font-size: 0.875rem;
+        line-height: 1.25;
+      }
+    }
+
+    .stat-desc {
+      font-size: 0.625rem;
+      line-height: 1.15;
+      color: var(--muted-foreground);
+    }
+
+    @media (min-width: 640px) {
+      .stat-desc {
+        font-size: 0.75rem;
+      }
+    }
+
+    svg {
+      display: inline-block;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <section class="card">
+      
+      <!-- Brand Header -->
+      <header class="header">
+        <span class="logo-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 7v14"/>
+            <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>
+          </svg>
+        </span>
+        <div style="text-align: left;">
+          <span class="brand-title">VIVA BOOKS</span>
+          <span class="brand-sub">PUBLICATION</span>
+        </div>
+      </header>
+
+      <!-- Main Headline & Intro -->
+      <div style="text-align: center;">
+        <h1 class="hero-title">
+          Earn <span class="highlight">₹23,500–45,000</span> Monthly from Home
+        </h1>
+        
+        <a href="https://t.me/+TYk16zPlu-M2NDFl" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-hero" onclick="if(window.fbq){fbq('track','Lead');}">
+          Start Earning Now
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+
+        <p class="hero-desc">
+          India's most trusted handwriting work platform by VIVA BOOKS PUBLICATION. Get materials delivered to your doorstep, complete the work, and earn guaranteed income.
+        </p>
+      </div>
+
+      <!-- Preview Image -->
+      <figure class="preview-figure">
+        <img 
+          src="https://notebook-benefit-showcase.lovable.app/__l5e/assets-v1/c88281ea-5b10-4c3a-9f4f-bec28310c8e6/notebook-writing.jpg" 
+          alt="An open handwritten notebook beside a pen, a plant, and a cup" 
+          width="196" 
+          height="196"
+          loading="eager"
+        />
+      </figure>
+
+      <!-- Live Handwriting Preview Box -->
+      <div class="handwriting-box">
+        <div class="handwriting-row">
+          <span class="handwriting-text">Viva Books</span>
+          <svg class="pen-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 21h8"/>
+            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/>
+          </svg>
+        </div>
+        <p class="handwriting-caption">
+          Live handwriting preview — the work you'll do
+        </p>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="cta-grid">
+        <a href="https://t.me/+TYk16zPlu-M2NDFl" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-cta" onclick="if(window.fbq){fbq('track','Lead');}">
+          Start Earning Now
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+
+        <a href="https://t.me/+TYk16zPlu-M2NDFl" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-cta" onclick="if(window.fbq){fbq('track','Contact');}">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-foreground);">
+            <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/>
+            <path d="m21.854 2.147-10.94 10.939"/>
+          </svg>
+          Join Telegram Channel
+        </a>
+      </div>
+
+      <!-- Trust Badges -->
+      <dl class="stats-grid">
+        <div class="stat-card">
+          <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 3h12"/>
+            <path d="M6 8h12"/>
+            <path d="m6 13 8.5 8"/>
+            <path d="M6 13h3"/>
+            <path d="M9 13c6.667 0 6.667-10 0-10"/>
+          </svg>
+          <div>
+            <dt class="stat-title">₹23,500+</dt>
+            <dd class="stat-desc">Monthly</dd>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
+            <path d="M15 18H9"/>
+            <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/>
+            <circle cx="17" cy="18" r="2"/>
+            <circle cx="7" cy="18" r="2"/>
+          </svg>
+          <div>
+            <dt class="stat-title">Doorstep</dt>
+            <dd class="stat-desc">Delivery</dd>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+          <div>
+            <dt class="stat-title">100%</dt>
+            <dd class="stat-desc">Payout</dd>
+          </div>
+        </div>
+      </dl>
+
+    </section>
+  </main>
+
+</body>
+</html>
